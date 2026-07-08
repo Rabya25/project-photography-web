@@ -4,11 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photography by R</title>
+    <title>The R.</title>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Tangerine:wght@400;700&display=swap');
+
         * {
             margin: 0;
             padding: 0;
+            font-family: "Rubik", sans-serif;
         }
 
         nav {
@@ -33,7 +36,95 @@
         }
 
         .logo {
-            font-size: 20px;
+            font-size: 25px;
+            font-weight: 400;
+        }
+
+        .main-sec {
+            margin: 20px;
+            padding: 20px;
+            height: 480px;
+            display: flex;
+            flex-direction: row;
+            position: relative;
+        }
+
+        .txt2 {
+
+            font-size: 200px;
+            position: absolute;
+
+            margin: 50px 20px;
+        }
+
+        .txt3 {
+            font-family: "Tangerine";
+            font-size: 70px;
+            position: absolute;
+            margin-left: 900px;
+            margin-top: 290px;
+            font-weight: 100;
+        }
+
+        .mid-sec {
+            height: 810px;
+            margin: 20px;
+            position: relative;
+            border: 5px solid black;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+            column-rule: 5px solid #131212;
+            row-rule: 5px solid #000000;
+        }
+
+        img {
+            padding: 10px 40px;
+            height: 250px;
+        }
+
+        .top-btn {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .btn {
+            height: 30px;
+            margin: 15px;
+            padding: 0px 6px;
+            width: 50px;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .btn:hover{
+             background-color: rgb(168, 168, 168);
+        }
+
+        .date {
+            margin: 15px;
+        }
+
+        .title {
+            text-align: center;
+            margin: 15px;
+        }
+
+        .contact {
+            height: 80px;
+            margin: 50px 20px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            column-rule: 5px solid black;
+            row-rule: 5px solid black;
+            border: 5px solid black;
+        }
+
+        .foot {
+            text-align: center;
+            margin: 30px;
+            font-weight: 500;
         }
     </style>
 </head>
@@ -41,14 +132,87 @@
 <body>
     <header>
         <nav>
-            <div class="logo">Photography by R</div>
+            <div class="logo">The R.</div>
             <div>
-                <span class="nav-btn"> <a href="#shot-content">Explore</a> </span>
-                <span class="nav-btn"> <a href="#footer">Contact</a> </span>
+                <span class="nav-btn"> <a href="#content">Explore</a> </span>
+                <span class="nav-btn"> <a href="#contact-sec">Contact</a> </span>
             </div>
-
         </nav>
     </header>
+    <main>
+        <div class="main-sec">
+            <div class="txt2">Photography</div>
+            <div class="txt3"> <b>By</b> Rabya </div>
+        </div>
+        <div class="mid-sec" id="content">
+            <div>
+                <div class="top-btn">
+                    <p class="date">Feb 2024</p>
+                    <button class="btn"><a href="icon-img/1.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/1.jpg" alt="Calm lake at sunset">
+                <p class="title"><i>"Calm lake at sunset"</i></p>
+            </div>
+            <div>
+                <div class="top-btn">
+                    <p class="date">Feb 2024</p>
+                    <button class="btn"><a href="icon-img/2.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/2.jpg" alt="Quiet afternoon at the park">
+                <p class="title"><i>"Quiet afternoon at the park"</i></p>
+            </div>
+            <div>
+                <div class="top-btn">
+                    <p class="date">Dec 2023</p>
+                    <button class="btn"><a href="icon-img/3.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/3.jpg" alt="Wildflowers among green leaves">
+                <p class="title"><i>"Wildflowers among green leaves"</i></p>
+            </div>
+            <div>
+                <div class="top-btn">
+                    <p class="date">May 2025</p>
+                    <button class="btn"><a href="icon-img/4.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/4.jpg" alt="Sunset in mountains">
+                <p class="title"><i>"Sunset in mountains"</i></p>
+            </div>
+            <div>
+                <div class="top-btn">
+                    <p class="date">April 2025</p>
+                    <button class="btn"><a href="icon-img/5.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/5.jpg" alt="Butterfly &amp; flowers">
+                <p class="title"><i>"Butterfly &amp; flowers"</i></p>
+            </div>
+            <div>
+                <div class="top-btn">
+                    <p class="date">March 2026</p>
+                    <button class="btn"><a href="icon-img/6.jpg" download><embed height="20px"
+                                src="icon-img/download-btn.svg" />
+                        </a></button>
+                </div>
+                <img src="icon-img/6.jpg" alt="Golden sunset">
+                <p class="title"><i>"Golden sunset"</i></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="contact" id="contact-sec">
+            <div class="foot"><a href="#">LinkedIn</a></div>
+            <div class="foot"><a href="mailto:rabyam6563@gmail.com">Email: rabyam6563@gmail.com</a></div>
+        </div>
+    </footer>
 
 </body>
 

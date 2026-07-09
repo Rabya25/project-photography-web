@@ -24,7 +24,10 @@
         a {
             text-decoration: none;
             color: black;
+        }
 
+        a:hover {
+            color: grey;
         }
 
         .nav-btn {
@@ -32,7 +35,6 @@
             border-radius: 20px;
             margin: 5px;
             padding: 8px 17px;
-
         }
 
         .logo {
@@ -50,10 +52,8 @@
         }
 
         .txt2 {
-
             font-size: 200px;
             position: absolute;
-
             margin: 50px 20px;
         }
 
@@ -64,6 +64,11 @@
             margin-left: 900px;
             margin-top: 290px;
             font-weight: 100;
+            color: grey;
+        }
+
+        b {
+            color: black;
         }
 
         .mid-sec {
@@ -77,6 +82,22 @@
             gap: 10px;
             column-rule: 5px solid #131212;
             row-rule: 5px solid #000000;
+        }
+
+        @media (max-width:900px) {
+            .mid-sec {
+                grid-template-columns: 1fr;
+                border: none;
+                height: 200vh;
+            }
+
+        }
+
+        @media (max-width:1325px) {
+            .mid-sec {
+                grid-template-columns: 2fr;
+            }
+
         }
 
         img {
@@ -98,8 +119,8 @@
             background-color: white;
         }
 
-        .btn:hover{
-             background-color: rgb(168, 168, 168);
+        .btn:hover {
+            background-color: rgb(168, 168, 168);
         }
 
         .date {
@@ -114,17 +135,46 @@
         .contact {
             height: 80px;
             margin: 50px 20px;
+
             display: grid;
             grid-template-columns: 1fr 2fr;
-            column-rule: 5px solid black;
-            row-rule: 5px solid black;
-            border: 5px solid black;
+            column-rule: 5px solid #525252;
+            row-rule: 5px solid #525252;
+            border: 5px solid #525252;
         }
 
         .foot {
             text-align: center;
             margin: 30px;
             font-weight: 500;
+        }
+
+        @media (max-width:900px) {
+            .main-sec {
+                height: 20vh;
+                padding: 0px 0px 30px 0px;
+                margin: 5px;
+            }
+
+            .txt2 {
+                font-size: 60px;
+                margin: 0px 26px;
+            }
+
+            .txt3 {
+                margin: 80px 10px 0px 290px;
+                font-size: 30px;
+            }
+
+        }
+
+        @media (max-width:900px) {
+            .contact {
+              margin-top: 560px;
+                }
+             .foot {
+                    margin: 10px;
+                }
         }
     </style>
 </head>
@@ -148,9 +198,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">Feb 2024</p>
-                    <button class="btn"><a href="icon-img/1.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/1.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/1.jpg" alt="Calm lake at sunset">
                 <p class="title"><i>"Calm lake at sunset"</i></p>
@@ -158,9 +210,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">Feb 2024</p>
-                    <button class="btn"><a href="icon-img/2.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/2.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/2.jpg" alt="Quiet afternoon at the park">
                 <p class="title"><i>"Quiet afternoon at the park"</i></p>
@@ -168,9 +222,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">Dec 2023</p>
-                    <button class="btn"><a href="icon-img/3.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/3.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/3.jpg" alt="Wildflowers among green leaves">
                 <p class="title"><i>"Wildflowers among green leaves"</i></p>
@@ -178,9 +234,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">May 2025</p>
-                    <button class="btn"><a href="icon-img/4.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/4.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/4.jpg" alt="Sunset in mountains">
                 <p class="title"><i>"Sunset in mountains"</i></p>
@@ -188,9 +246,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">April 2025</p>
-                    <button class="btn"><a href="icon-img/5.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/5.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/5.jpg" alt="Butterfly &amp; flowers">
                 <p class="title"><i>"Butterfly &amp; flowers"</i></p>
@@ -198,9 +258,11 @@
             <div>
                 <div class="top-btn">
                     <p class="date">March 2026</p>
-                    <button class="btn"><a href="icon-img/6.jpg" download><embed height="20px"
-                                src="icon-img/download-btn.svg" />
-                        </a></button>
+                    <button class="btn">
+                        <a href="icon-img/6.jpg" download>
+                            <embed height="20px" src="icon-img/download-btn.svg" />
+                        </a>
+                    </button>
                 </div>
                 <img src="icon-img/6.jpg" alt="Golden sunset">
                 <p class="title"><i>"Golden sunset"</i></p>

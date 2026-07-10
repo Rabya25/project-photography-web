@@ -87,7 +87,9 @@ b {
 
 @media (max-width:1325px) {
     .mid-sec {
-        grid-template-columns: 2fr;
+        grid-template-columns: 1fr 1fr;
+        height: 1250px;
+    
     }
 
 }
